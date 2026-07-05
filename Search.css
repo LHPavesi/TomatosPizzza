@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+}
+body{
+    font-family: 'Libre Bodoni', sans-serif;
+    background-color: #9E2828;
+}
+#config{
+    position: sticky;
+    top: 0;
+}
+
+#verde2{
+     
+    display:  grid;
+    grid-template-columns: 75% 25%;
+    align-items: center;
+    background-color: #425939;
+    width: 100%;
+    height: 65px;
+    
+
+}
+#container1{
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+}
+
+#imagem1{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+#footer-list{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    color: #D9D9D9;
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 21px;
+    margin-right: 200px;
+    margin-top: 80px;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+#img2{
+    
+    margin-left: 160px;
+     width: 215px;
+     height: 215px;
+     object-fit: cover;
+     
+ }
+#verde1{
+    display: flex;
+    margin-top: -60px;
+    margin-left: 270px;
+    justify-content: center;
+}
+#nav{
+    font-family:'Libre Bodoni', sans-serif;
+    color: #D9D9D9;
+    display: flex;
+    gap: 130px;
+    list-style: none;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+#hr1{
+  width: -40vh;
+  height: 0.5px;
+}
+#hr2{
+    position: absolute;
+    top: 84px;
+    right: 134px;
+    
+  width: 92vh;
+  height: 1px;
+}
+.bolder{
+     font-family:'Libre Bodoni', sans-serif;
+    font-weight: 700;
+}
+input{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 18px;
+   margin-left: 15px;
+    width: 1200px;
+    height: 40px;
+    border: none;
+    padding-left: 20px;
+}
+#verde3{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+   
+    background-color: #425939;
+    width: 100%;
+    height: 65px;
+}
+#login{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 20px;
+    margin-right: 20px;
+    width: 200px;
+    height: 42px;
+    background-color: #D9D9D9;
+    border: none;
+   
+}
+#login:hover{
+    background-color: #bb7373;
+    color: white;
+    cursor: pointer;
+}
+
+.baixo{
+
+    margin-top: 1px;
+}
+
+.ani{
+    text-decoration: none;
+    color: white;
+    position: relative;
+}
+
+.ani::after{
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 1px;
+    background-color: white;
+
+    bottom: -1px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    transition: 0.3s ease;
+}
+
+.ani:hover::after{
+    width: 100%;
+}
+#cardapio1{
+    color: white;
+    font-size: 96px;
+    margin-left: 25px;
+    margin-top: 10px;
+   
+}
+#vermelho3{
+    background-color: #9E2828;
+    width: 100%;
+    height: 100vh;
+}
+#grid{
+    margin-top: 20vh;
+    display: grid;
+    grid-template-columns: 100vh;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    width: 100%;
+    height: 100%;
+    justify-items: center;
+    row-gap:50px   
+    
+}
+.item1 {
+    display: flex;
+    background-color: #D9D9D9;
+    width: 90%;
+    height: 100%;
+}
+
+.pizzas {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+}
+.tit{
+    margin-top: 10px;
+    margin-left: 10px;
+     font-size: 40px;
+}
+.flex {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: space-between;
+}
+.tit2{
+    margin-top: 15px;
+    margin-left: 10px;
+     font-size: 29px;
+}
+.tit3{
+   
+    margin-top: 60px;
+    margin-left: 10px;
+     font-size: 29px;
+     padding-bottom: 20px;
+     
+}
+.comprar{
+    font-family:'Libre Bodoni', sans-serif;
+    background-color: #386E32;
+    width: 100%;
+    border: none;
+    height: 42px;
+    color: white;
+    font-size: 20px;
+}
+.comprar:hover{
+    
+    background-color: #db5b5b;
+    color: white;
+    cursor: pointer;
+}
+#vermelho2{
+   
+    display: grid;
+    grid-template-columns: 20% 80%;
+    background-color: #386E32;
+    width: 100%;
+    margin-top:  160vh;
+    height: 158px;
+
+
+
+}
+#search{
+    position: absolute;
+    right: 660px;
+    bottom: 12px;
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 20px;
+    margin-right: 20px;
+    width: 80px;
+    height: 40px;
+    background-color: #D9D9D9;
+    border: none;
+   
+}
+#search:hover{
+    background-color: #9E2828;
+    color: white;
+    cursor: pointer;
+}
+#lupa{
+    width: 40px;
+}#img3{
+    
+    display: grid;
+    justify-content: center;
+     align-items: center;
+ width: 55px;
+    height: 55px;
+    object-fit: cover;
+  
+    
+}
+#imagem{
+    margin-top: 20px;
+     display: grid;
+    justify-content: center;
+     align-items: center;
+     width: 80px;
+    height: 80px;
+    background-color: aliceblue;
+      margin-bottom: 60px;
+    border-radius: 500%;
+    
+}
+#verde{
+    
+    display: grid;
+    grid-template-columns: 35% 60% 5%;
+    grid-template-rows: 100%;
+    background-color: #386E32;
+    width: 100%;
+    height: 140px;
+    align-items: center;
+
+}
+
+#hr2{
+    position: absolute;
+    top: 65px;
+    right: 134px;
+    
+  width: 92vh;
+  height: 1px;
+}
+ .nope{
+    text-decoration: none;
+    color: white;
+}
+
+

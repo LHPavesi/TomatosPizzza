@@ -1,0 +1,377 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+}
+body{
+    font-family: 'Libre Bodoni', sans-serif;
+    background-color: #9E2828;
+}
+#config{
+    position: sticky;
+    top: 0;
+}
+
+#verde2{
+     
+    display:  grid;
+    grid-template-columns: 75% 25%;
+    align-items: center;
+    background-color: #425939;
+    width: 100%;
+    height: 65px;
+
+}
+#vermelho2{
+    display: grid;
+    grid-template-columns: 20% 80%;
+    background-color: #386E32;
+    width: 100%;
+    height: 158px;
+    margin-top: 10vh;
+
+
+
+}
+#footer-list{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    color: #D9D9D9;
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 21px;
+    margin-right: 200px;
+    margin-top: 80px;
+    
+    justify-content: center;
+    align-items: center;
+}
+#vermelho3{
+    background-color: #9E2828;
+    width: 100%;
+    height: 400px;
+}
+#img2{
+    
+    margin-left: 160px;
+     width: 215px;
+     height: 215px;
+     object-fit: cover;
+     
+ }
+#verde1{
+    display: flex;
+    margin-top: -60px;
+    margin-left: 270px;
+    justify-content: center;
+}
+#nav{
+    font-family:'Libre Bodoni', sans-serif;
+    color: #D9D9D9;
+    display: flex;
+    gap: 130px;
+    list-style: none;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+#hr1{
+  width: -40vh;
+  height: 0.5px;
+}
+#hr2{
+    position: absolute;
+    top: 84px;
+    right: 134px;
+    
+  width: 92vh;
+  height: 1px;
+}
+.bolder{
+     font-family:'Libre Bodoni', sans-serif;
+    font-weight: 700;
+}
+
+#verde3{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+   
+    background-color: #425939;
+    width: 100%;
+    height: 65px;
+}
+#login{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 20px;
+    margin-right: 20px;
+    width: 200px;
+    height: 42px;
+    background-color: #D9D9D9;
+    border: none;
+   
+}
+#login:hover{
+    background-color: #bb7373;
+    color: white;
+    cursor: pointer;
+
+}
+
+
+.baixo{
+
+    margin-top: 1px;
+}
+.ani{
+    text-decoration: none;
+    color: white;
+    position: relative;
+}
+
+.ani::after{
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 1px;
+    background-color: white;
+
+    bottom: -1px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    transition: 0.3s ease;
+}
+
+.ani:hover::after{
+    width: 100%;
+}
+#search{
+    position: absolute;
+    right: 660px;
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 20px;
+    margin-right: 20px;
+    width: 80px;
+    height: 40px;
+    background-color: #D9D9D9;
+    border: none;
+   
+}
+#search:hover{
+    background-color: #bb7373;
+    color: white;
+    cursor: pointer;
+}
+#lupa{
+    width: 40px;
+}
+#U{
+     font-family:'Libre Bodoni', sans-serif;
+    font-size: 128px;
+    color: white;
+    margin-left: 2vh;
+     margin-top: 2vh;
+
+}
+#PP{
+    margin-left: 2vh;
+    margin-top: 8vh;
+     font-family:'Libre Bodoni', sans-serif;
+    font-size: 32px;
+    color: white;
+    letter-spacing: 1.5px;
+   
+}
+
+
+#img3{
+    
+    display: grid;
+    justify-content: center;
+     align-items: center;
+ width: 55px;
+    height: 55px;
+    object-fit: cover;
+  
+    
+}
+#imagem{
+    margin-top: 20px;
+     display: grid;
+    justify-content: center;
+     align-items: center;
+     width: 80px;
+    height: 80px;
+    background-color: aliceblue;
+      margin-bottom: 60px;
+    border-radius: 500%;
+    
+}
+#verde{
+    
+    display: grid;
+    grid-template-columns: 35% 60% 5%;
+    grid-template-rows: 100%;
+    background-color: #386E32;
+    width: 100%;
+    height: 140px;
+    align-items: center;
+
+}
+
+#hr2{
+    position: absolute;
+    top: 65px;
+    right: 134px;
+    
+  width: 92vh;
+  height: 1px;
+}
+#img2{
+    
+    margin-left: 160px;
+     width: 215px;
+     height: 215px;
+     object-fit: cover;
+     
+ }
+
+ 
+ #menuzin{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    width: 652px;
+    height: 90vh;
+    background-color: #31622C;
+    align-items: center;
+        
+
+ }
+#item1{
+    display: flex;
+    justify-content: center;
+    
+    
+    
+ }
+ #vermelho1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 4vh;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    
+}
+#loggin{
+    
+    color: white;
+    font-size: 77px;
+    margin-left: 20px;
+    padding-bottom: 50px;
+   
+   
+}
+.botaologin{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 30px;
+    margin-right: 20px;
+    width: 540px;
+    height: 60px;
+    background-color: #9E2828;
+    border: none;
+    border-radius: 75px;
+    margin-left: 50px;
+    color: white;
+   
+   
+}
+.botaologin:hover{
+    background-color: #D9D9D9;
+    color: white;
+    cursor: pointer;
+    color: black;
+
+}
+.linha{
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 236px;
+    height: 1px;
+}
+p{
+     color: white;
+      font-size: 30px;
+}
+#ysy{
+    display: flex;
+   
+  
+    justify-content: center;
+}
+input{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 21px;
+   margin-left: 45px;
+    width: 560px;
+    height: 67px;
+    border: #9E2828 solid 2px;
+    padding-left: 20px;
+    background-color: #2A5225;
+    color: white;
+}
+input::placeholder{
+    color: white;
+    opacity: 0.8;
+}
+.confirmar{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 30px;
+    margin-right: 20px;
+    width: 540px;
+    height: 65px;
+    background-color: #6A1D1D;
+    border: none;
+    border-radius: 75px;
+    margin-left: 50px;
+    color: white;
+   
+   
+}
+.confirmar:hover{
+    background-color: #D9D9D9;
+    color: white;
+    cursor: pointer;
+    color: black;
+
+}
+#cadastro{
+    font-family:'Libre Bodoni', sans-serif;
+    font-size: 30px;
+    margin-right: 20px;
+    width: 300px;
+    height: 50px;
+    background-color: #D9D9D9;
+    border: none;
+    border-radius: 75px;
+    margin-right: 350px;
+    margin-top: 20px;
+    
+    color: black; 
+   
+}
+#cadastro:hover{
+    background-color: #6A1D1D;
+    color: white;
+    cursor: pointer;
+   
+color: white;
+}
